@@ -1,0 +1,16 @@
+红白匣用到的第三方组件（许可全文在 licenses 文件夹）
+
+模拟内核，编译好的网页版在 vendor/core，未作修改：
+FCEUmm（libretro 移植）      GPL-2.0   https://github.com/libretro/libretro-fceumm
+Nestopia UE（libretro 移植） GPL-2.0   https://github.com/libretro/nestopia
+RetroArch                    GPL-3.0   https://github.com/libretro/RetroArch
+编译脚本和对应的源码版本     https://github.com/arianrhodsandlot/retroarch-emscripten-build/tree/v1.22.2
+
+其他：
+Nostalgist.js   MIT                https://github.com/arianrhodsandlot/nostalgist
+Electron        MIT                https://github.com/electron/electron
+Preact / htm    MIT / Apache-2.0   https://github.com/preactjs/preact  https://github.com/developit/htm
+fflate          MIT                https://github.com/101arrowz/fflate
+思源宋体、思源黑体（Noto Serif SC / Noto Sans SC）  SIL OFL 1.1  https://github.com/notofonts/noto-cjk
+
+本程序不包含任何游戏文件和游戏画面。

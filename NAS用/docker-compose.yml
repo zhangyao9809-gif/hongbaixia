@@ -1,0 +1,21 @@
+# 让外地的电脑连回家里 NAS 用的 Tailscale。
+# 绿联系统：应用中心装好 Docker → Docker → 项目 → 新建 → 粘贴这份 → 部署。
+# 部署后打开容器日志，里面有一条 https://login.tailscale.com/... 链接，点开登录自己的账号即可，不用填密钥。
+services:
+  tailscale:
+    image: tailscale/tailscale:stable
+    container_name: tailscale
+    hostname: nas
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      - TS_STATE_DIR=/var/lib/tailscale
+      - TS_USERSPACE=false
+      - TS_AUTH_ONCE=true
+    volumes:
+      - ./state:/var/lib/tailscale
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
